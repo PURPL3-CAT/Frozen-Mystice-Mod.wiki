@@ -9,4 +9,4 @@ Eternal trees generate in Aphlice Biomes and are guarded by Eternal Guardians, s
 *** Ice
 Regular Ice now crafts into Frost Tools.
 *** Mystice and Mystium
-When the Frozen Beast is killed, it drops a Mystice Artifact which smelts into a Mystice Gem. The Mystice Gem can be crafted into Mystice Tools and Armor, which are really strong. They can also be crafted with Aphlice and Coldium Blocks to make a Mystium Ingot. Mystium Ingots can be smithed with diamond armor to make Mystium Armor.
+When the Frozen Beast is killed, it drops a Mystice Artifact which smelts into a Mystice Gem. The Mystice Gem can be crafted into Mystice Tools and Armor, which are really strong. They can also be crafted with Aphlice and Coldium Blocks to make a Mystium Ingot. Mystium Ingots can be smithed with diamond armor and tools to make Mystium Armor and tools.
