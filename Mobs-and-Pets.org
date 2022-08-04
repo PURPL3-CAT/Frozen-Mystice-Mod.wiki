@@ -1,0 +1,6 @@
+* Mobs and Pets
+Frozen Mystice adds a variety of new mobs and pets to the game.
+*** Chill
+The chill is a hostile mob in the Aphlice Biomes, and is similar to the husk, except for the fact that it looks like a frozen ghost.
+*** Eternal Guardian
+The Eternal Guardian is passive toward players until provoked by either being attacked or holding something made of Eternal Wood.
