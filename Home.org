@@ -1,6 +1,6 @@
 * Frozen Mystice Wiki
 Frozen Mystice is a mod made using MCreator and Blockbench. It adds new features such as new materials, mobs, biomes, a boss, and a new dimension.
-** Materials
+** [[https://github.com/PURPL3-CAT/Frozen-Mystice-Mod/wiki/Materials/][Materials]]
 ** Mobs and Pets
 ** Boss
 ** Biomes and Dimension
