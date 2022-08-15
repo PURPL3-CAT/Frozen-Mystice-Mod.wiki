@@ -3,7 +3,7 @@ Frozen Mystice has a variety of new materials to make tools and armor with.
 *** Aphlice
 Aphlice generates in the Aphlice Biomes and can be mined with an iron pickaxe. Its used to make Mystice Portal Frames (which are lit by an Mystice Wand).
 *** Coldium
-Coldium ore generates in the Aphlice Biomes and is minable with a diamond pickaxe. It has to be smelted into coldium ingots. Its used to craft coldium tools and armor as well as the Mystice Wand and Portal Frames(and Coldium block and Nuggets). The nuggets can be used to breed Shyllice.
+Coldium ore generates in the Aphlice Biomes and is minable with a diamond pickaxe. It has to be smelted into coldium ingots. Its used to craft coldium tools and armor as well as the Mystice Wand and Portal Frames(and Coldium block and Nuggets). The nuggets are also ammo for the Mystice Staff
 *** Eternal Wood and Shards
 Eternal trees generate in Aphlice Biomes and are guarded by Eternal Guardians, so watch out. When the logs are mined, they drop eternal shards. The shards can be used to craft back into logs (and then planks, wood, slabs, stairs, pressure plate, button, you know). They can also craft into eternal rods (like sticks) and then eternal tools and armor. The rods are also needed to make The Mystice Wand.
 *** Ice
